@@ -1,0 +1,23 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\hamin\\documents\\unreal projects\\task07\\source\\task07\\private\\task07gamemodebase.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\hamin\\documents\\unreal projects\\task07\\intermediate\\build\\win64\\x64\\task07editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\hamin\\documents\\unreal projects\\task07\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\task07\\definitions.task07.h",
+            "c:\\users\\hamin\\documents\\unreal projects\\task07\\source\\task07\\public\\task07gamemodebase.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "c:\\users\\hamin\\documents\\unreal projects\\task07\\intermediate\\build\\win64\\unrealeditor\\inc\\task07\\uht\\task07gamemodebase.generated.h",
+            "c:\\users\\hamin\\documents\\unreal projects\\task07\\source\\task07\\public\\task07pawn.h",
+            "c:\\users\\hamin\\documents\\unreal projects\\task07\\intermediate\\build\\win64\\unrealeditor\\inc\\task07\\uht\\task07pawn.generated.h",
+            "c:\\users\\hamin\\documents\\unreal projects\\task07\\source\\task07\\public\\task07playercontroller.h",
+            "c:\\users\\hamin\\documents\\unreal projects\\task07\\intermediate\\build\\win64\\unrealeditor\\inc\\task07\\uht\\task07playercontroller.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

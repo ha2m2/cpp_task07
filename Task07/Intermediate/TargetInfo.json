@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Task07",
+			"Path": "..\\Source\\Task07.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "Task07Editor",
+			"Path": "..\\Source\\Task07Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

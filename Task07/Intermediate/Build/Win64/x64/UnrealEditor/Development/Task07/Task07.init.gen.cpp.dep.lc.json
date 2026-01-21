@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\hamin\\documents\\unreal projects\\task07\\intermediate\\build\\win64\\unrealeditor\\inc\\task07\\uht\\task07.init.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\hamin\\documents\\unreal projects\\task07\\intermediate\\build\\win64\\x64\\task07editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\hamin\\documents\\unreal projects\\task07\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\task07\\definitions.task07.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

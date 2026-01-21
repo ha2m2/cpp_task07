@@ -1,0 +1,18 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/hamin/Documents/Unreal Projects/Task07/Content/Maps/LV_Basic.umap",
+				"C:/Users/hamin/Documents/Unreal Projects/Task07/Content/Blueprints/BP_Task07GameModeBase.uasset",
+				"C:/Users/hamin/Documents/Unreal Projects/Task07/Content/Blueprints/BP_Task07Pawn.uasset",
+				"C:/Users/hamin/Documents/Unreal Projects/Task07/Content/Inputs/IA_Move.uasset",
+				"C:/Users/hamin/Documents/Unreal Projects/Task07/Content/Inputs/IA_Look.uasset",
+				"C:/Users/hamin/Documents/Unreal Projects/Task07/Content/Blueprints/BP_Task07PlayerController.uasset",
+				"C:/Users/hamin/Documents/Unreal Projects/Task07/Content/Inputs/IMC_Pawn.uasset"
+			]
+		}
+	]
+}

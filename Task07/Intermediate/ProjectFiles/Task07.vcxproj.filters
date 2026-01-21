@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\Task07.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Task07.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\Task07Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <None Include="..\..\UpgradeLog.htm" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\Task07">
+      <UniqueIdentifier>{037ECD74-A800-3180-874B-56F396FDC493}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Task07\Task07.Build.cs">
+      <Filter>Source\Task07</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Task07\Task07.cpp">
+      <Filter>Source\Task07</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Task07\Task07.h">
+      <Filter>Source\Task07</Filter>
+    </ClCompile>
+    <Filter Include="Source\Task07\Private">
+      <UniqueIdentifier>{3B965705-487F-3799-B18F-4D1E285F555F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Task07\Private\Task07GameModeBase.cpp">
+      <Filter>Source\Task07\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Task07\Private\Task07Pawn.cpp">
+      <Filter>Source\Task07\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Task07\Private\Task07PlayerController.cpp">
+      <Filter>Source\Task07\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\Task07\Public">
+      <UniqueIdentifier>{97CFF93B-ADAE-3547-9592-60E3F87F07DC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Task07\Public\Task07GameModeBase.h">
+      <Filter>Source\Task07\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Task07\Public\Task07Pawn.h">
+      <Filter>Source\Task07\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Task07\Public\Task07PlayerController.h">
+      <Filter>Source\Task07\Public</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
